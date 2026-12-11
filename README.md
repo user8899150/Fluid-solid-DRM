@@ -40,6 +40,6 @@ After extracting the encrypted archive, set the MATLAB Current Folder to the dir
    - drm_cloads.inp: equivalent nodal load definitions.
 
 8. Include the generated loads in the complete model `Job-DRM-load.inp`: add `*Include, input=abaqus_drm_loads/drm_amplitudes.inp` before `*Step`, and add `*Include, input=abaqus_drm_loads/drm_cloads.inp` inside the intended analysis step, after its procedure definition and before `*End Step`. Keep the include paths accessible from the Abaqus job directory. The amplitudes use total time starting at zero; account for any preceding steps. Verify the instance names and acoustic degree of freedom (default: 8), then submit the complete model for coupled dynamic analysis in Abaqus/Standard 2021.
+9. The code can be run directly to reproduce the corresponding 2D homogeneous free-field example with vertically incident P waves presented in the paper.
 
-The source-code archive is encrypted for peer review. Please contact the corresponding author to obtain the decryption password.
-
+The source code is provided as a password-protected archive, with access details available from the corresponding author upon request.
