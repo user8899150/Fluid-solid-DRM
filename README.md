@@ -41,5 +41,5 @@ After extracting the encrypted archive, set the MATLAB Current Folder to the dir
 
 8. Include the generated loads in the complete model `Job-DRM-load.inp`: add `*Include, input=abaqus_drm_loads/drm_amplitudes.inp` before `*Step`, and add `*Include, input=abaqus_drm_loads/drm_cloads.inp` inside the intended analysis step, after its procedure definition and before `*End Step`. Keep the include paths accessible from the Abaqus job directory. The amplitudes use total time starting at zero; account for any preceding steps. Verify the instance names and acoustic degree of freedom (default: 8), then submit the complete model for coupled dynamic analysis in Abaqus/Standard 2021.
 
-The source-code archive is encrypted for peer review. The decryption password is provided separately through the journal submission system.
+The source-code archive is encrypted for peer review. Please contact the corresponding author to obtain the decryption password.
 
